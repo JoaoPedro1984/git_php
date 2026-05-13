@@ -13,7 +13,7 @@ if($media >= 6 && $freq >= 75){
     echo "Aluno Aprovado!";
 }
 elseif($media <= 6 && $freq >= 75){
-    echo "Aluno Reprovado por Nota!";
+    echo "Aluno Nãoprovado por Nota!";
     
     $notaR = readline("Digite a nota de recuperação");
     $mediaf = $media + $notaR;
